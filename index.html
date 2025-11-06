@@ -1,24 +1,29 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caramel&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Сайт</title>
 </head>
 <body>
+
     <div class="top-frame"></div>
     
     <nav class="nav">
         <div class="logo">
-        <img src="assets/img/main_logo.png" alt="Логотип" width="145" height="61">
+            <img src="assets/img/main_logo.png" alt="Логотип" class="logo-img">
         </div>
-        <div class="nav-item nav-main active">ГЛАВНАЯ</div>
-        <div class="nav-item nav-directions">НАПРАВЛЕНИЯ</div>
-        <div class="nav-item nav-about">О НАС</div>
-        <div class="nav-item nav-contact">КОНТАКТЫ</div>
+        <ul class="nav-list">
+            <li class="nav-item nav-main active">ГЛАВНАЯ</li>
+            <li class="nav-item nav-directions">НАПРАВЛЕНИЯ</li>
+            <li class="nav-item nav-about">О НАС</li>
+            <li class="nav-item nav-contact">КОНТАКТЫ</li>
+        </ul>
         <div class="search">
-                <img src="assets/img/Search_Icon.svg.png" alt="Поиск" width="37" height="37">
+            <img src="assets/img/Search_Icon.svg.png" alt="Поиск" class="search-icon">
         </div>
         <div class="lang">
             <span class="active">RU</span>|<span>EN</span>
@@ -40,5 +45,190 @@
             <div class="button-text">Смотреть направления</div>
         </div>
     </div>
+    
+    <section id="spec" class="section">
+        <div class="spec">
+            <div class="spectext">
+                <span class="colored-text">Специальности</span>
+                <span class="black-text">нашего колледжа</span>
+            </div>
+            <div class="specialties-container">
+                <div class="nadp">IT - Специальности</div>
+                <div class="nadp">Графические Специальности</div>
+            </div>
+            <div class="lines-container">
+                <div class="rframe1"></div>
+                <div class="rframe2"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="block-container">
+        <div class="block">
+            <div class="popular-badge">
+                <div class="popular-text">САМОЕ ПОПУЛЯРНОЕ</div>
+            </div>
+            <img src="assets/img/лого1.png" alt="Иконка" class="specialty-icon">
+            <div class="specialty-title">09.02.07 Информационные системы и программирование</div>
+            <div class="divider-line"></div>
+            <div class="studies-title">Изучает:</div>
+            <div class="studies-desc">Студенты учатся создавать, сопровождать и модернизировать информационные системы и программное обеспечение. Это включает в себя весь цикл — от анализа требований и проектирования до написания кода, тестирования и технической поддержки.</div>
+            <div class="graduate-title">Кем работает выпускник:</div>
+            <div class="graduate-list">Программист, Веб-разработчик, Разработчик баз данных, Специалист по сопровождению информационных систем, Системный администратор</div>
+            <div class="salary-line"></div>
+            <div class="salary">120 000 р. в год</div>
+        </div>
+        <div class="button-container mobile-only">
+            <div class="direction-button">
+                <div class="button-text">Смотреть направления</div>
+            </div>
+        </div>
+        
+        <div class="block">
+            <img src="assets/img/лого2.png" alt="Иконка" class="specialty-icon">
+            <div class="specialty-title">10.02.05 Обеспечение информационной безопасности автоматизированных систем</div>
+            <div class="divider-line"></div>
+            <div class="studies-title">Изучает:</div>
+            <div class="studies-desc">Студенты учатся комплексно защищать информацию в компьютерных системах от всех видов угроз: несанкционированного доступа, утечек, вирусных атак и взлома. Это практическая специальность, нацеленная на обеспечение кибербезопасности организаций</div>
+            <div class="graduate-title">Кем работает выпускник:</div>
+            <div class="graduate-list">Специалист по кибербезопасности, Аналитик защищённости, Администратор корпоративной защиты, Пентестер</div>
+            <div class="salary-line"></div>
+            <div class="salary">120 000 р. в год</div>
+        </div>
+        <div class="button-container second-button mobile-only">
+            <div class="direction-button">
+                <div class="button-text">Смотреть направления</div>
+            </div>
+        </div>
+        
+        <div class="block">
+            <img src="assets/img/лого3.png" alt="Иконка" class="specialty-icon">
+            <div class="specialty-title">54.01.20 Графический дизайнер</div>
+            <div class="divider-line"></div>
+            <div class="studies-title">Изучает:</div>
+            <div class="studies-desc">Станьте востребованным специалистом, создающим визуал для брендов и платформ. На курсе вы освоите не только основы композиции и типографики, но и дизайн для социальных сетей, веб-сайтов и UI/UX. Творчество, которое приносит результат.</div>
+            <div class="graduate-title">Кем работает выпускник:</div>
+            <div class="graduate-list">Графический дизайнер, Веб-дизайнер, Дизайнер рекламы и полиграфии, Художник-верстальщик, Дизайнер упаковки, Моушн-дизайнер (базово), UX/UI-дизайнер (начальный уровень)</div>
+            <div class="salary-line"></div>
+            <div class="salary">120 000 р. в год</div>
+        </div>
+        <div class="button-container third-button mobile-only">
+            <div class="direction-button">
+                <div class="button-text">Смотреть направления</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Для десктопной версии -->
+    <div class="buttons-wrapper desktop-only">
+        <div class="button-container">
+            <div class="direction-button">
+                <div class="button-text">Смотреть направления</div>
+            </div>
+        </div>
+        <div class="button-container second-button">
+            <div class="direction-button">
+                <div class="button-text">Смотреть направления</div>
+            </div>
+        </div>
+        <div class="button-container third-button">
+            <div class="direction-button">
+                <div class="button-text">Смотреть направления</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="education-section">
+        <div class="education-title">
+            <span class="create-text">Создаем</span>
+            <span class="future-text"> будущее образования</span>
+        </div>
+    </div>
+    
+    <div class="mkit-description">
+        МКИТ — это не просто колледж. Это экосистема для взращивания digital-лидеров нового поколения. Мы объединяем лучшие образовательные практики, передовые технологии и партнерство с индустрией.
+    </div>
+    
+    <div class="bottom-line"></div>
+    
+    <div class="stats-container">
+        <div class="stat-item left">
+            <div class="stat-number">10</div>
+            <div class="stat-text">Лет на рынке</div>
+        </div>
+        <div class="stat-item center">
+            <div class="stat-number">50</div>
+            <div class="stat-text">Выпускников</div>
+        </div>
+        <div class="stat-item right">
+            <div class="stat-number">20</div>
+            <div class="stat-text">Преподавателей</div>
+        </div>
+    </div>
+    
+    <div class="advantages-title">
+        Наши приемущества
+    </div>
+    
+    <div class="advantages-section">
+        <div class="advantage-item">
+            <div class="advantage-header">
+                <div class="advantage-icon"><img src="assets/img/календарь.png" alt="schedule"></div>
+                <div class="advantage-title">Внедрение системы личного кабинета-дневника ученика, в приложении на телефоне</div>
+                <div class="advantage-arrow">
+                    <div class="arrow-line"></div>
+                    <div class="arrow-line"></div>
+                    <div class="arrow-line"></div>
+                    <div class="arrow-line"></div>
+                </div>
+            </div>
+            <div class="advantage-content">
+                <div class="content-left">
+                    <div class="feature-item">
+                        <div class="feature-number">01.</div>
+                        <div class="feature-title">Всё расписание и контроль долгов в одном месте</div>
+                        <div class="feature-desc">Забудь о бумажных дневниках. Ты видишь своё расписание на неделю вперёд, а система самостоятельно подсвечивает ближайшие экзамены и учебные задолженности. Ни одна пересдача не останется без твоего внимания.</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-number">02.</div>
+                        <div class="feature-title">Встроенный заказ из Darkside не выходя из приложения</div>
+                        <div class="feature-desc">Голоден? Не переключаясь между программами, открой встроенный раздел, выбери еду или напитки и оформи заказ. Он сразу уйдёт на кухню Darkside. Оплата картой или наличными при получении. Ты экономишь время, которое важнее.</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-number">03.</div>
+                        <div class="feature-title">Цифровое портфолио и рейтинг студентов</div>
+                        <div class="feature-desc">Это твой личный профиль успеха. Публикуй и структурируй свои лучшие учебные проекты, чертежи и дизайн-макеты. Отслеживай свой академический рейтинг, получай достижения за активность и расти в рейтинге среди других студентов.</div>
+                    </div>
+                </div>
+                <div class="content-right">
+                    <div class="iphone-mockup"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+    </footer>
+    
+    <div class="mobile-menu-overlay"></div>
+    <div class="mobile-menu-content">
+        <div class="mobile-menu-header">
+            <div class="mobile-logo">
+                <img src="assets/img/main_logo.png" alt="Логотип" class="mobile-logo-img">
+            </div>
+            <div class="mobile-close">&times;</div>
+        </div>
+        <ul class="mobile-nav-list">
+            <li class="mobile-nav-item mobile-nav-main active">ГЛАВНАЯ</li>
+            <li class="mobile-nav-item mobile-nav-directions">НАПРАВЛЕНИЯ</li>
+            <li class="mobile-nav-item mobile-nav-about">О НАС</li>
+            <li class="mobile-nav-item mobile-nav-contact">КОНТАКТЫ</li>
+        </ul>
+        <div class="mobile-lang">
+            <span class="active">RU</span> | <span>EN</span>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
 </body>
 </html>
